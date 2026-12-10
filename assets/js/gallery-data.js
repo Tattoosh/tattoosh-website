@@ -10,6 +10,8 @@
         "festival"  – people, crowds and festival moments
         "stall"     – our stall, set-up and the crew at work
         "faces"     – face paint, glitter and face gems
+        "team"      – photos of the Tattoosh crew. These ONLY show under the
+                      "Meet the team" button; everything else shows under "Gallery".
       A photo can have more than one tag, e.g. ["tattoos", "festival"].
    4. Optional: add  feature: true  to show the photo in the strip on the home page.
 
@@ -50,5 +52,18 @@ window.TATTOOSH_GALLERY = [
   { src: "images/gallery/superman-tattoos.jpg",         alt: "Three friends with matching Superman chest tattoos",          tags: ["tattoos", "festival"], feature: true },
   { src: "images/gallery/latitude-corner-stall.jpg",    alt: "The Tattoosh corner stall at Latitude Festival",              tags: ["stall"] },
   { src: "images/gallery/chest-tattoos-lads.jpg",       alt: "Two festival-goers with matching script chest tattoos",       tags: ["tattoos", "festival"] },
-  { src: "images/gallery/stall-front-price-board.jpg",  alt: "Front of the Tattoosh stall with the design board",           tags: ["stall"] }
+  { src: "images/gallery/stall-front-price-board.jpg",  alt: "Front of the Tattoosh stall with the design board",           tags: ["stall"] },
+  { src: "images/gallery/team-in-the-stall.jpg", alt: "The Tattoosh crew together inside the stall", tags: ["team"] },
+  { src: "images/gallery/team-glitter-selfie.jpg", alt: "Glittery crew selfie in front of the design boards", tags: ["team"] },
+  { src: "images/gallery/team-packing-the-van.jpg", alt: "Thumbs up from the crew while packing the van", tags: ["team"] },
+  { src: "images/gallery/team-hi-vis-setup.jpg", alt: "Crew in hi-vis on set-up day", tags: ["team"] },
+  { src: "images/gallery/team-main-stage-night.jpg", alt: "The crew in the crowd at the main stage after a long day", tags: ["team"] },
+  { src: "images/gallery/team-stall-bunting.jpg", alt: "Crew selfie under the bunting at the stall", tags: ["team"] },
+  { src: "images/gallery/team-night-out.jpg", alt: "The crew celebrating on a festival night out", tags: ["team"] },
+  { src: "images/gallery/team-stall-selfie.jpg", alt: "Crew selfie inside the Tattoosh stall", tags: ["team"] },
+  { src: "images/gallery/team-in-the-crowd.jpg", alt: "The crew dancing in the festival crowd", tags: ["team"] },
+  { src: "images/gallery/team-sunny-field.jpg", alt: "Sunny selfie on an empty festival field before the gates open", tags: ["team"] },
+  { src: "images/gallery/team-woods-at-night.jpg", alt: "Crew night out in the festival woods", tags: ["team"] },
+  { src: "images/gallery/team-chilling-campsite.jpg", alt: "Crew chilling at the campsite after hours", tags: ["team"] },
+  { src: "images/gallery/team-mirror-selfie.jpg", alt: "Crew mirror selfie in the stall", tags: ["team"] }
 ];

@@ -46,14 +46,17 @@
   if (grid) {
     var current = [];
     var render = function (tag) {
-      current = photos.filter(function (p) { return tag === "all" || (p.tags || []).indexOf(tag) > -1; });
+      current = photos.filter(function (p) {
+        var isTeam = (p.tags || []).indexOf("team") > -1;
+        return tag === "team" ? isTeam : !isTeam;
+      });
       grid.innerHTML = current.map(function (p, i) {
         return '<figure><img src="' + p.src + '" alt="' + esc(p.alt) + '" loading="lazy">' +
           '<figcaption>' + esc(p.alt) + '</figcaption>' +
           '<button class="open" data-i="' + i + '" aria-label="Enlarge: ' + esc(p.alt) + '"></button></figure>';
       }).join("");
     };
-    render("all");
+    render("gallery");
 
     document.querySelectorAll(".filters button").forEach(function (b) {
       b.addEventListener("click", function () {
