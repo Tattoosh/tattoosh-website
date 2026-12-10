@@ -9,6 +9,7 @@
         "tattoos"   – close-ups of airbrush tattoos / face paint
         "festival"  – people, crowds and festival moments
         "stall"     – our stall, set-up and the crew at work
+        "faces"     – face paint, glitter and face gems
       A photo can have more than one tag, e.g. ["tattoos", "festival"].
    4. Optional: add  feature: true  to show the photo in the strip on the home page.
 
@@ -16,6 +17,33 @@
    ========================================================================== */
 
 window.TATTOOSH_GALLERY = [
+  { src: "images/gallery/tattoosh-stall-banner-field.jpg", alt: "The Tattoosh stall with its big red banner in a festival field", tags: ["stall"] },
+  { src: "images/gallery/cobra-back-tattoo.jpg", alt: "Airbrushed cobra tattoo across a festival-goer's back", tags: ["tattoos"] },
+  { src: "images/gallery/three-friends-face-paint.jpg", alt: "Three friends with matching face paint and glitter", tags: ["faces", "festival"] },
+  { src: "images/gallery/artist-face-painting-outside.jpg", alt: "Tattoosh artist face painting a customer outside the stall", tags: ["faces", "stall"] },
+  { src: "images/gallery/panther-arm-tattoo.jpg", alt: "Black panther airbrush tattoo on an upper arm", tags: ["tattoos"] },
+  { src: "images/gallery/girls-showing-tattoos-stall.jpg", alt: "Five friends showing off their new tattoos inside the stall", tags: ["tattoos", "festival", "stall"] },
+  { src: "images/gallery/face-gems-feathers.jpg", alt: "Smiling festival-goer with face gems, glitter and feathers", tags: ["faces"] },
+  { src: "images/gallery/leg-tattoos-upside-down.jpg", alt: "Friends goofing around showing off arm and leg tattoos", tags: ["tattoos", "festival"] },
+  { src: "images/gallery/couple-in-stall.jpg", alt: "A happy couple inside the Tattoosh stall", tags: ["festival", "stall"] },
+  { src: "images/gallery/wolf-calf-tattoo.jpg", alt: "Wolf head airbrush tattoo on a calf", tags: ["tattoos"] },
+  { src: "images/gallery/unicorn-crew-face-paint.jpg", alt: "Four friends with face paint and unicorn ears", tags: ["faces", "festival"] },
+  { src: "images/gallery/airbrushing-a-hand.jpg", alt: "Artist airbrushing a tattoo onto a customer's hand", tags: ["tattoos", "stall"] },
+  { src: "images/gallery/floral-back-shoulder.jpg", alt: "Colourful floral airbrush design across a back and shoulder", tags: ["tattoos"] },
+  { src: "images/gallery/green-glitter-face.jpg", alt: "Grinning festival-goer with green glitter face paint", tags: ["faces"] },
+  { src: "images/gallery/choosing-at-design-board.jpg", alt: "Festival-goer with airbrush tattoos pointing at the design board", tags: ["tattoos", "stall"] },
+  { src: "images/gallery/face-painting-in-stall.jpg", alt: "Face painting a customer inside the Tattoosh stall", tags: ["faces", "stall"] },
+  { src: "images/gallery/glitter-faces-selfie.jpg", alt: "Two friends with glitter faces on a sunny festival evening", tags: ["faces", "festival"] },
+  { src: "images/gallery/showing-arm-tattoos.jpg", alt: "Customer proudly showing script tattoos on both arms", tags: ["tattoos"] },
+  { src: "images/gallery/stall-busy-festival.jpg", alt: "A busy afternoon at the Tattoosh stall", tags: ["stall", "festival"] },
+  { src: "images/gallery/lily-shoulder-tattoo.jpg", alt: "Lily and swirl airbrush tattoo across a shoulder", tags: ["tattoos"] },
+  { src: "images/gallery/two-friends-face-paint-stall.jpg", alt: "Two friends with face paint inside the stall", tags: ["faces"] },
+  { src: "images/gallery/neck-tattoo-profile.jpg", alt: "Small airbrush tattoo on the side of a neck", tags: ["tattoos"] },
+  { src: "images/gallery/artist-at-work-mirror.jpg", alt: "Artist at work, seen in the stall mirror", tags: ["stall"] },
+  { src: "images/gallery/neck-tattoo-small.jpg", alt: "Tiny airbrush tattoo behind the ear", tags: ["tattoos"] },
+  { src: "images/gallery/angel-wings-back.jpg", alt: "Black airbrush angel wings tattoo across an upper back", tags: ["tattoos"] },
+  { src: "images/gallery/face-paint-sunglasses.jpg", alt: "Smiling festival-goer with an airbrushed forehead design", tags: ["faces"] },
+  { src: "images/gallery/face-paint-selfie.jpg", alt: "Two friends with festival face paint inside the stall", tags: ["faces", "stall"] },
   { src: "images/gallery/stall-crowd-sunny.jpg",        alt: "Queue at the Tattoosh stall on a sunny festival afternoon", tags: ["stall", "festival"], feature: true },
   { src: "images/gallery/happy-customers-tattoos.jpg",  alt: "Happy festival-goers showing off fresh airbrush tattoos",      tags: ["tattoos", "festival"], feature: true },
   { src: "images/gallery/artist-at-work.jpg",           alt: "Tattoosh artist airbrushing a design inside the stall",       tags: ["stall"], feature: true },
