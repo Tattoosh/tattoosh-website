@@ -7,7 +7,6 @@ Plain HTML/CSS/JS. You don't need to install or build anything: upload this fold
 |---|---|
 | index.html | Home |
 | gallery.html | Photo gallery (filters + full-screen viewer) |
-| events.html | Book Us: event types, why Tattoosh, FAQ, enquiry form |
 | about.html | Our Story: timeline and a short history of tattoos |
 | join-us.html | Join the Crew, with application form |
 | contact.html | Contact |
@@ -25,7 +24,7 @@ Open the `.html` file in a text editor (VS Code, BBEdit or TextEdit in plain-tex
 
 Colours and fonts are at the top of `assets/css/style.css`.
 
-## Forms (contact, event enquiry, crew application)
+## Forms (contact and crew application)
 The forms use the free FormSubmit service to email you at **contact@tattoosh.com**. You don't need an account.
 - **The first time** someone submits a form on the live site, FormSubmit sends an activation email to that address. Click the link in it once, and from then on every submission arrives as an email.
 - To change the email address, search all the .html files for `formsubmit.co/contact@tattoosh.com` and replace it.
