@@ -142,6 +142,8 @@ h3 { font-size: 1.3rem; font-weight: 700; }
 .hero-copy { padding: 1rem 0 4rem; display: grid; grid-template-columns: 1.1fr 1fr; gap: 1rem 4rem; align-items: end; }
 .hero-copy h1 { margin: 0; }
 .hero-copy .lead { max-width: 52ch; }
+.hero-side { max-width: 52ch; }
+.hero-cta { justify-content: center; }
 @media (max-width: 860px) { .hero-copy { grid-template-columns: 1fr; padding-top: 0; } }
 
 /* ---------- Page header (inner pages) ---------- */
