@@ -29,6 +29,18 @@
     reveals.forEach(function (el) { el.classList.add("in"); });
   }
 
+  /* Timeline photo slots: show the photo if the file exists, keep the placeholder if not */
+  document.querySelectorAll(".tl-photo[data-src]").forEach(function (fig) {
+    var img = new Image();
+    img.onload = function () {
+      img.alt = fig.getAttribute("data-alt") || "";
+      img.loading = "lazy";
+      fig.innerHTML = "";
+      fig.appendChild(img);
+    };
+    img.src = fig.getAttribute("data-src");
+  });
+
   var photos = window.TATTOOSH_GALLERY || [];
 
   /* Home page: featured photo strip */

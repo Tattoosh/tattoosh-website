@@ -306,6 +306,45 @@ h3 { font-size: 1.3rem; font-weight: 700; }
 }
 .timeline .year { font-family: var(--font-display); font-size: 1.9rem; color: var(--red-deep); line-height: 1; display: block; margin-bottom: .2rem; }
 
+/* ---------- Journey timeline (Our Story) with photo slots ---------- */
+.journey { list-style: none; margin: 0 auto; padding: 0; position: relative; max-width: 1060px; }
+.journey::before { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; border-left: 2px dashed var(--red); transform: translateX(-1px); }
+.journey li { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 0 5rem; align-items: center; padding-bottom: 3.5rem; }
+.journey li::before {
+  content: ""; position: absolute; left: 50%; top: 50%; width: 20px; height: 20px; border-radius: 50%;
+  background: var(--red); box-shadow: 0 0 0 6px var(--ink-2); transform: translate(-50%, -50%);
+}
+.journey li:nth-child(even) .tl-text { order: 2; }
+.journey li:nth-child(odd) .tl-text { text-align: right; }
+.tl-text .year { font-family: var(--font-display); font-size: 2.6rem; color: var(--red); line-height: 1; display: block; }
+.tl-text h3 { margin: .3rem 0 .4rem; }
+.tl-text p { color: var(--muted); margin: 0; }
+.tl-photos { display: flex; gap: 1rem; }
+.journey li:nth-child(odd) .tl-photos { justify-content: flex-start; }
+.journey li:nth-child(even) .tl-photos { justify-content: flex-end; }
+.tl-photo {
+  margin: 0; width: min(200px, 46%); aspect-ratio: 1 / 1; background: #fffaf0; padding: 8px 8px 26px; border-radius: 4px;
+  box-shadow: var(--shadow); transform: rotate(-3deg); transition: transform .3s ease;
+}
+.tl-photo + .tl-photo { transform: rotate(3deg) translateY(12px); }
+.tl-photo:hover { transform: rotate(0) scale(1.05); z-index: 2; }
+.tl-photo img { width: 100%; height: 100%; object-fit: cover; }
+.tl-ph {
+  display: grid; place-content: center; justify-items: center; gap: .4rem; width: 100%; height: 100%;
+  border: 2px dashed #d8ccb4; color: #a89b85; font-size: .8rem; text-align: center;
+}
+.tl-ph svg { width: 34px; height: 34px; }
+.tl-photo.tl-emblem { background: none; box-shadow: none; padding: 0; aspect-ratio: 1; width: min(220px, 60%); transform: none; }
+.tl-photo.tl-emblem img { object-fit: contain; }
+@media (max-width: 760px) {
+  .journey::before { left: 10px; }
+  .journey li { grid-template-columns: 1fr; gap: 1rem; padding: 0 0 3rem 2.6rem; }
+  .journey li::before { left: 11px; top: .9rem; }
+  .journey li:nth-child(even) .tl-text { order: 0; }
+  .journey li:nth-child(odd) .tl-text { text-align: left; }
+  .journey li .tl-photos { justify-content: flex-start !important; }
+}
+
 /* ---------- Quote ---------- */
 .big-quote {
   font-family: var(--font-script); font-size: clamp(2.2rem, 6vw, 4rem); line-height: 1.15;
