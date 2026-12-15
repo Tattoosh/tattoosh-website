@@ -32,7 +32,7 @@ Plain static HTML/CSS/JS, no build step, no framework. Upload as-is.
 | `index.html` | Home: hero banner, intro + one centred "See our work" button, ticker, "Where art meets the festival spirit" (text + 4-photo polaroid pile that pulls out on hover/tap), "Pick your poison (it washes off)" (3 cards: Airbrush tattoos / Face painting & glitter / Our DIY corner), 20-years badge, Festivals we love, photo strip, quick questions FAQ, Join-the-crew band |
 | `gallery.html` | Two buttons only: **Gallery** (default) and **Meet the team**. Masonry grid + full-screen viewer |
 | `about.html` | Our Story (shorter banner): "From Cardiff to the fields" text on the **left** (stays in view while scrolling) beside the **Our journey** timeline on the **right** (single-sided, `journey-side`; stacks below the text under 960px), 2005–2027 with 2 photo slots per year, values, motto quote, short history of tattoos |
-| `join-us.html` | Join the Crew (shorter banner): **What you get** perks first (6 large cards, 3×2), then the summer text + What you'll be doing, then Apply = email + Instagram (no form) |
+| `join-us.html` | Join the Crew (shorter banner): "A summer you'll remember" text + What you'll be doing, then **What you get** perks (6 large cards, 3×2), then Apply = email + Instagram (no form) |
 | `contact.html` | Contact: email + Instagram + join-the-crew card (no form) |
 | `thanks.html`, `404.html` | Old form thank-you page (unused since forms were removed), not-found page |
 

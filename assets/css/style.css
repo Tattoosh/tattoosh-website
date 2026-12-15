@@ -453,8 +453,7 @@ h3 { font-size: 1.3rem; font-weight: 700; }
 .page-head-compact h1 { font-size: clamp(2.3rem, 5vw, 3.6rem); }
 .page-head-compact .lead { margin-bottom: 0; }
 
-/* Join the Crew: perks straight under the banner, roomier cards */
-.perks-sec { padding-top: clamp(2.5rem, 4vw, 3.5rem); }
+/* Join the Crew: roomier perk cards */
 .perks-sec .section-head { margin-bottom: 2rem; }
 .perks { gap: 1.6rem; }
 .perks .card { padding: 2rem 2rem 2.2rem; }
