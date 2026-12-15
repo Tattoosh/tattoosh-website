@@ -13,13 +13,13 @@ Read this before working on the site. Last updated 14 December 2026.
 
 ## Where things live
 - **GitHub repo:** `Tattoosh/tattoosh-website` (renamed from `tattoosh00/tattoosh-website`), branch `main`. Public. Pushing to `main` = publishing.
-- **Live site:** https://www.tattoosh.com and https://tattoosh.com, served by a **Cloudflare Worker named `tattoosh-website`** (both domains added as Custom domains, DNS records of type "Worker"). Still to confirm: that the Worker auto-deploys from GitHub (Cloudflare → Workers & Pages → tattoosh-website → Settings → Builds). After a push, check for a Cloudflare build check on the commit.
+- **Live site:** https://www.tattoosh.com and https://tattoosh.com, served by a **Cloudflare Worker named `tattoosh-website`** (both domains added as Custom domains, DNS records of type "Worker"). Confirmed 15 Dec: a push to `main` reaches the live site within about a minute (no Cloudflare check shows on the commit; verify by fetching the live page).
 - **GitHub Pages** is also switched on (preview at https://tattoosh.github.io/tattoosh-website/, formerly tattoosh00.github.io). It is optional now.
 - **Source material on Rami's Mac (Dropbox):**
   `~/Library/CloudStorage/Dropbox/Tattoosh(Google Drive)/Tattoosh/Promotional Displays/WebSite Material/`
   - `pictures for gallery/`: gallery photos (already added)
   - `The team/`: crew photos (already added, "Meet the team")
-  - `pictures for timeline/`: Our Story timeline photos (2005–2010 done; more to come)
+  - `pictures for timeline/`: Our Story timeline photos (all done)
   - `tattoosh-static-site/`: an older local copy of the site (out of date; GitHub is the master copy)
   - Brand files: `Gemini_Generated_Image_*` banners, `Tattoo-Style 20 Years Celebration Emblem.png`
   Files there are often Dropbox "online-only"; staging them downloads them.
@@ -59,10 +59,8 @@ Plain static HTML/CSS/JS, no build step, no framework. Upload as-is.
 - Full site built and live on tattoosh.com via Cloudflare; GitHub as master copy.
 - Home "Pick your poison" photos: angel-wings back tattoo composited onto a lightly blurred festival-field background (`angel-wings-back.jpg`), face-paint-with-sunglasses, straightened DIY-corner stall photo.
 - Gallery: 34 customer/stall photos + 13 crew photos.
-- Our Story: new text and photo timeline; all years filled (2005–2023), with video clips in 2015 and 2023 (the 2008 "FileJuicer" watermark was cropped out).
+- Our Story (live 15 Dec): new text and photo timeline; all years filled (2005–2023), with video clips in 2015 and 2023 (the 2008 "FileJuicer" watermark was cropped out).
 - DNS issue on 11 Dec: www.tattoosh.com showed NXDOMAIN only on Rami's ISP (Bezeq, 194.90.0.1) because of a cached "doesn't exist" answer. Cloudflare's records were correct, and it cleared on its own.
 
 ## Still to do
-1. **If not already done:** push the Our Story timeline update (14–15 Dec, committed locally; push was refused because the Claude GitHub App wasn't installed on the Tattoosh account). Make sure the timeline update (about.html, style.css, main.js, images/timeline/*) is on GitHub. It was prepared in the previous chat but could not be pushed there (handed over as `tattoosh-website-update.zip`).
-2. Confirm Cloudflare auto-deploys from GitHub.
-3. Optional ideas Rami hasn't asked for yet: festival logos (needs official files), the short video `pictures for gallery/IMG_2458.mov` (12 MB .mov; would need converting to a small web clip), checking the FAQ answers (how long tattoos last, removal) match how Tattoosh works.
+1. Optional ideas Rami hasn't asked for yet: festival logos (needs official files), the short video `pictures for gallery/IMG_2458.mov` (12 MB .mov; would need converting to a small web clip), checking the FAQ answers (how long tattoos last, removal) match how Tattoosh works.
