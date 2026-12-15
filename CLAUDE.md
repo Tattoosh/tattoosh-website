@@ -42,7 +42,7 @@ Plain static HTML/CSS/JS, no build step, no framework. Upload as-is.
 - `assets/js/main.js`: mobile menu, scroll reveal (`.reveal` → `.in`), home photo strip, gallery buttons + lightbox, timeline photo slots.
 - `assets/js/gallery-data.js`: **the gallery list**. Each photo: `{ src, alt, tags, feature? }`. Tags: `tattoos`, `festival`, `stall`, `faces`, `team`. Photos tagged `team` show **only** under "Meet the team"; everything else shows under "Gallery". `feature: true` = shown in the home page strip (4 max).
 - `images/gallery/`: gallery photos (resized to ≤1400px, JPEG q≈85, descriptive kebab-case names).
-- `images/timeline/`: timeline photos named `YEAR-1.jpg` / `YEAR-2.jpg` (square crop, 800×800). A slot shows the photo automatically if its file exists, otherwise a "Photo coming soon" placeholder. Years: 2005 2007 2008 2010 2015 2016 2018 2020 2021 2023 (2027 shows the 20-years emblem).
+- `images/timeline/`: timeline photos named `YEAR-1.jpg` / `YEAR-2.jpg` (square crop, 800×800). A slot shows the photo automatically if its file exists, otherwise a "Photo coming soon" placeholder. Years: 2005 2007 2008 2010 2015 2016 2018 2021 2023 (2027 shows the 20-years emblem; 2020 was removed at Rami's request). A slot can also hold a short silent looping clip: `YEAR-N.mp4` (square, ~6–8 s, <1 MB, no audio) + `YEAR-N-poster.jpg`, written into about.html as a `<video>` in a `tl-photo tl-video` figure (2015-2 and 2023-2 are clips). main.js plays clips only while on screen and not at all for reduced-motion users.
 - `images/brand/`: logo (cut out of the banner), favicons, 20-years emblem, OG image. `images/hero/`: home hero banner (desktop + mobile versions).
 - **Forms** (contact, crew application) post to FormSubmit (`https://formsubmit.co/contact@tattoosh.com`) and redirect to `https://www.tattoosh.com/thanks.html`. The first live submission sends an activation email to contact@tattoosh.com, which must be clicked once.
 - `_headers` (Cloudflare caching/security), `robots.txt`, `sitemap.xml` (keep in sync with the pages), `site.webmanifest`, `README.md` (owner-facing how-to).
@@ -59,11 +59,10 @@ Plain static HTML/CSS/JS, no build step, no framework. Upload as-is.
 - Full site built and live on tattoosh.com via Cloudflare; GitHub as master copy.
 - Home "Pick your poison" photos: angel-wings back tattoo composited onto a lightly blurred festival-field background (`angel-wings-back.jpg`), face-paint-with-sunglasses, straightened DIY-corner stall photo.
 - Gallery: 34 customer/stall photos + 13 crew photos.
-- Our Story: new text and photo timeline; 2005, 2007, 2008, 2010 photos added (the 2008 "FileJuicer" watermark was cropped out).
+- Our Story: new text and photo timeline; all years filled (2005–2023), with video clips in 2015 and 2023 (the 2008 "FileJuicer" watermark was cropped out).
 - DNS issue on 11 Dec: www.tattoosh.com showed NXDOMAIN only on Rami's ISP (Bezeq, 194.90.0.1) because of a cached "doesn't exist" answer. Cloudflare's records were correct, and it cleared on its own.
 
 ## Still to do
-1. **If not already done:** make sure the Our Story timeline update (about.html, style.css, main.js, images/timeline/*) is on GitHub. It was prepared in the previous chat but could not be pushed there (handed over as `tattoosh-website-update.zip`).
-2. Timeline photos for 2015, 2016, 2018, 2020, 2021, 2023 (Rami will supply).
-3. Confirm Cloudflare auto-deploys from GitHub.
-4. Optional ideas Rami hasn't asked for yet: festival logos (needs official files), the short video `pictures for gallery/IMG_2458.mov` (12 MB .mov; would need converting to a small web clip), checking the FAQ answers (how long tattoos last, removal) match how Tattoosh works.
+1. **If not already done:** push the Our Story timeline update (14–15 Dec, committed locally; push was refused because the Claude GitHub App wasn't installed on the Tattoosh account). Make sure the timeline update (about.html, style.css, main.js, images/timeline/*) is on GitHub. It was prepared in the previous chat but could not be pushed there (handed over as `tattoosh-website-update.zip`).
+2. Confirm Cloudflare auto-deploys from GitHub.
+3. Optional ideas Rami hasn't asked for yet: festival logos (needs official files), the short video `pictures for gallery/IMG_2458.mov` (12 MB .mov; would need converting to a small web clip), checking the FAQ answers (how long tattoos last, removal) match how Tattoosh works.

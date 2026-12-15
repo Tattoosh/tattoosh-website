@@ -41,6 +41,25 @@
     img.src = fig.getAttribute("data-src");
   });
 
+  /* Timeline video slots: play only while on screen, stay still for reduced-motion users */
+  var tlVideos = document.querySelectorAll(".tl-video video");
+  if (tlVideos.length) {
+    var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    tlVideos.forEach(function (v) {
+      v.muted = true;
+      if (still) { v.removeAttribute("autoplay"); v.pause(); }
+    });
+    if (!still && "IntersectionObserver" in window) {
+      var vio = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { var p = e.target.play(); if (p && p.catch) p.catch(function () {}); }
+          else e.target.pause();
+        });
+      }, { threshold: 0.25 });
+      tlVideos.forEach(function (v) { vio.observe(v); });
+    }
+  }
+
   var photos = window.TATTOOSH_GALLERY || [];
 
   /* Home page: featured photo strip */
