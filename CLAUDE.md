@@ -45,6 +45,7 @@ Plain static HTML/CSS/JS, no build step, no framework. Upload as-is.
 - `images/timeline/`: timeline photos named `YEAR-1.jpg` / `YEAR-2.jpg` (square crop, 800×800). A slot shows the photo automatically if its file exists, otherwise a "Photo coming soon" placeholder. Years: 2005 2007 2008 2010 2015 2016 2018 2021 2023 (2027 shows the 20-years emblem; 2020 was removed at Rami's request). A slot can also hold a short silent looping clip: `YEAR-N.mp4` (square, ~6–8 s, <1 MB, no audio) + `YEAR-N-poster.jpg`, written into about.html as a `<video>` in a `tl-photo tl-video` figure (2015-2 and 2023-2 are clips). main.js plays clips only while on screen and not at all for reduced-motion users.
 - `images/brand/`: logo (cut out of the banner), favicons, 20-years emblem, OG image. `images/hero/`: home hero banner (desktop + mobile versions).
 - **Forms** (contact, crew application) post to FormSubmit (`https://formsubmit.co/contact@tattoosh.com`) and redirect to `https://www.tattoosh.com/thanks.html`. The first live submission sends an activation email to contact@tattoosh.com, which must be clicked once.
+- **Cache-busting:** every page links its CSS/JS as `style.css?v=YYYYMMDD` (also main.js, gallery-data.js). Browsers keep `/assets/*` for a day, so **whenever you change a CSS/JS file, bump `?v=` on all pages** or visitors keep seeing the old design (this bit Rami on 15 Dec).
 - `_headers` (Cloudflare caching/security), `robots.txt`, `sitemap.xml` (keep in sync with the pages), `site.webmanifest`, `README.md` (owner-facing how-to).
 
 ## How Rami likes to work
