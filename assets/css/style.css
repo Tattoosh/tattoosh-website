@@ -427,3 +427,28 @@ h3 { font-size: 1.3rem; font-weight: 700; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* ---------- Our Story: story text on the left, timeline beside it on the right ---------- */
+.story-split-sec { padding-top: clamp(3rem, 5vw, 4.5rem); }
+.story-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: clamp(2.5rem, 5vw, 5rem); align-items: start; }
+.story-text { position: sticky; top: 100px; }
+.story-text h2 { margin-top: 0; font-size: clamp(2rem, 3.4vw, 2.8rem); }
+.story-text p { color: var(--muted); }
+.story-timeline .section-head { margin-bottom: 2rem; }
+.story-timeline .section-head h2 { margin-top: 0; font-size: clamp(2rem, 3.4vw, 2.8rem); }
+/* single-sided timeline: dashed line on the left, text then polaroids */
+.journey-side::before { left: 10px; transform: none; }
+.journey-side li { grid-template-columns: 1fr; gap: 1rem; padding: 0 0 2.8rem 2.8rem; }
+.journey-side li::before { left: 11px; top: .9rem; }
+.journey-side li:nth-child(even) .tl-text { order: 0; }
+.journey-side li:nth-child(odd) .tl-text { text-align: left; }
+.journey-side li .tl-photos { justify-content: flex-start !important; }
+.journey-side .tl-photo { width: min(200px, 44%); }
+@media (max-width: 960px) {
+  .story-split { grid-template-columns: 1fr; }
+  .story-text { position: static; }
+}
+/* Our Story: shorter banner so the story and timeline start higher up */
+.page-head-compact { padding-top: clamp(2.5rem, 5vw, 3.5rem) !important; padding-bottom: clamp(2rem, 4vw, 3rem) !important; }
+.page-head-compact h1 { font-size: clamp(2.3rem, 5vw, 3.6rem); }
+.page-head-compact .lead { margin-bottom: 0; }
