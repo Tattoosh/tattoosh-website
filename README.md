@@ -8,7 +8,7 @@ Plain HTML/CSS/JS. You don't need to install or build anything: upload this fold
 | index.html | Home |
 | gallery.html | Photo gallery (filters + full-screen viewer) |
 | about.html | Our Story: timeline and a short history of tattoos |
-| join-us.html | Join the Crew, with application form |
+| join-us.html | Join the Crew (people apply by email or Instagram) |
 | contact.html | Contact |
 | thanks.html | Shown after a form is sent |
 | 404.html | "Page not found" |
@@ -24,10 +24,8 @@ Open the `.html` file in a text editor (VS Code, BBEdit or TextEdit in plain-tex
 
 Colours and fonts are at the top of `assets/css/style.css`.
 
-## Forms (contact and crew application)
-The forms use the free FormSubmit service to email you at **contact@tattoosh.com**. You don't need an account.
-- **The first time** someone submits a form on the live site, FormSubmit sends an activation email to that address. Click the link in it once, and from then on every submission arrives as an email.
-- To change the email address, search all the .html files for `formsubmit.co/contact@tattoosh.com` and replace it.
+## Contact
+The site has no forms. Visitors (and crew applicants) email **contact@tattoosh.com** or message **@_tattoosh** on Instagram. To change the email address, search all the .html files for `contact@tattoosh.com` and replace it.
 
 ## Publishing on Cloudflare Pages
 1. Go to the Cloudflare dashboard → Workers & Pages → Create → Pages → **Upload assets**.

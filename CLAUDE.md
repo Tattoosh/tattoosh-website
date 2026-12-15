@@ -32,9 +32,9 @@ Plain static HTML/CSS/JS, no build step, no framework. Upload as-is.
 | `index.html` | Home: hero banner, intro + one centred "See our work" button, ticker, "Where art meets the festival spirit" (text + 4-photo polaroid pile that pulls out on hover/tap), "Pick your poison (it washes off)" (3 cards: Airbrush tattoos / Face painting & glitter / Our DIY corner), 20-years badge, Festivals we love, photo strip, quick questions FAQ, Join-the-crew band |
 | `gallery.html` | Two buttons only: **Gallery** (default) and **Meet the team**. Masonry grid + full-screen viewer |
 | `about.html` | Our Story (shorter banner): "From Cardiff to the fields" text on the **left** (stays in view while scrolling) beside the **Our journey** timeline on the **right** (single-sided, `journey-side`; stacks below the text under 960px), 2005–2027 with 2 photo slots per year, values, motto quote, short history of tattoos |
-| `join-us.html` | Join the Crew + application form |
-| `contact.html` | Contact details + message form |
-| `thanks.html`, `404.html` | Form thank-you page, not-found page |
+| `join-us.html` | Join the Crew (shorter banner): **What you get** perks first (6 large cards, 3×2), then the summer text + What you'll be doing, then Apply = email + Instagram (no form) |
+| `contact.html` | Contact: email + Instagram + join-the-crew card (no form) |
+| `thanks.html`, `404.html` | Old form thank-you page (unused since forms were removed), not-found page |
 
 - **Menu (identical in every page's header):** Home · Gallery · Our Story · Join the Crew · Contact (red button). The footer repeats the page links. When changing the menu or footer, change **all** pages.
 - **The "Book Us" page (events.html) was deliberately removed** along with every link to it. Don't bring it back.
@@ -44,7 +44,7 @@ Plain static HTML/CSS/JS, no build step, no framework. Upload as-is.
 - `images/gallery/`: gallery photos (resized to ≤1400px, JPEG q≈85, descriptive kebab-case names).
 - `images/timeline/`: timeline photos named `YEAR-1.jpg` / `YEAR-2.jpg` (square crop, 800×800). A slot shows the photo automatically if its file exists, otherwise a "Photo coming soon" placeholder. Years: 2005 2007 2008 2010 2015 2016 2018 2021 2023 (2027 shows the 20-years emblem; 2020 was removed at Rami's request). A slot can also hold a short silent looping clip: `YEAR-N.mp4` (square, ~6–8 s, <1 MB, no audio) + `YEAR-N-poster.jpg`, written into about.html as a `<video>` in a `tl-photo tl-video` figure (2015-2 and 2023-2 are clips). main.js plays clips only while on screen and not at all for reduced-motion users.
 - `images/brand/`: logo (cut out of the banner), favicons, 20-years emblem, OG image. `images/hero/`: home hero banner (desktop + mobile versions).
-- **Forms** (contact, crew application) post to FormSubmit (`https://formsubmit.co/contact@tattoosh.com`) and redirect to `https://www.tattoosh.com/thanks.html`. The first live submission sends an activation email to contact@tattoosh.com, which must be clicked once.
+- **No forms:** Rami asked (15 Dec) to remove the contact and crew-application forms; people email contact@tattoosh.com or DM @_tattoosh instead. Don't add forms back unless he asks.
 - **Cache-busting:** every page links its CSS/JS as `style.css?v=YYYYMMDD` (also main.js, gallery-data.js). Browsers keep `/assets/*` for a day, so **whenever you change a CSS/JS file, bump `?v=` on all pages** or visitors keep seeing the old design (this bit Rami on 15 Dec).
 - `_headers` (Cloudflare caching/security), `robots.txt`, `sitemap.xml` (keep in sync with the pages), `site.webmanifest`, `README.md` (owner-facing how-to).
 

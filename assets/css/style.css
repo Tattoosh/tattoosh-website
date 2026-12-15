@@ -452,3 +452,16 @@ h3 { font-size: 1.3rem; font-weight: 700; }
 .page-head-compact { padding-top: clamp(2.5rem, 5vw, 3.5rem) !important; padding-bottom: clamp(2rem, 4vw, 3rem) !important; }
 .page-head-compact h1 { font-size: clamp(2.3rem, 5vw, 3.6rem); }
 .page-head-compact .lead { margin-bottom: 0; }
+
+/* Join the Crew: perks straight under the banner, roomier cards */
+.perks-sec { padding-top: clamp(2.5rem, 4vw, 3.5rem); }
+.perks-sec .section-head { margin-bottom: 2rem; }
+.perks { gap: 1.6rem; }
+.perks .card { padding: 2rem 2rem 2.2rem; }
+.perks .card h3 { font-size: 1.45rem; margin-bottom: .6rem; }
+.perks .card p { font-size: 1.1rem; line-height: 1.6; }
+/* Email + Instagram box (Join the Crew, Contact) */
+.contact-card { max-width: 460px; margin-inline: auto; padding: 2rem 2.2rem .8rem; }
+.perks { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 900px) { .perks { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .perks { grid-template-columns: 1fr; } }
