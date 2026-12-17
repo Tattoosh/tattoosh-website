@@ -41,6 +41,76 @@
     img.src = fig.getAttribute("data-src");
   });
 
+  /* Timeline: click or tap a polaroid to see it big (photos and clips), with arrows, Esc and swipe-free close */
+  var journey = document.querySelector(".journey");
+  if (journey) {
+    var tlv = document.createElement("div");
+    tlv.className = "lightbox tl-viewer";
+    tlv.setAttribute("role", "dialog"); tlv.setAttribute("aria-modal", "true"); tlv.setAttribute("aria-label", "Photo viewer");
+    tlv.innerHTML = '<button class="lb-close" aria-label="Close">&times;</button>' +
+      '<button class="lb-prev" aria-label="Previous photo">&#8249;</button>' +
+      '<button class="lb-next" aria-label="Next photo">&#8250;</button>' +
+      '<div class="tlv-frame"></div><p></p>';
+    document.body.appendChild(tlv);
+    var frame = tlv.querySelector(".tlv-frame"), cap = tlv.querySelector("p"), tIdx = 0, tLast = null;
+    var slots = function () {
+      return Array.prototype.filter.call(journey.querySelectorAll(".tl-photo"), function (f) {
+        return !f.classList.contains("tl-emblem") && f.querySelector("img, video");
+      });
+    };
+    var yearOf = function (f) { var li = f.closest("li"); var y = li && li.querySelector(".year"); return y ? y.textContent.trim() : ""; };
+    var tShow = function (i) {
+      var list = slots(); if (!list.length) return;
+      tIdx = (i + list.length) % list.length;
+      var f = list[tIdx], v = f.querySelector("video"), im = f.querySelector("img");
+      frame.innerHTML = "";
+      if (v) {
+        var big = document.createElement("video");
+        big.src = v.currentSrc || v.getAttribute("src"); big.poster = v.getAttribute("poster") || "";
+        big.muted = true; big.loop = true; big.playsInline = true; big.autoplay = true; big.controls = false;
+        big.setAttribute("aria-label", v.getAttribute("aria-label") || "");
+        frame.appendChild(big); var pp = big.play(); if (pp && pp.catch) pp.catch(function () {});
+        cap.textContent = yearOf(f) + (v.getAttribute("aria-label") ? " \u00b7 " + v.getAttribute("aria-label") : "");
+      } else {
+        var bi = document.createElement("img"); bi.src = im.currentSrc || im.src; bi.alt = im.alt || "";
+        frame.appendChild(bi);
+        cap.textContent = yearOf(f) + (im.alt ? " \u00b7 " + im.alt : "");
+      }
+    };
+    var tOpen = function (f) {
+      var list = slots(), i = list.indexOf(f); if (i < 0) return;
+      tLast = document.activeElement; tShow(i); tlv.classList.add("open");
+      tlv.querySelector(".lb-close").focus(); document.body.style.overflow = "hidden";
+    };
+    var tClose = function () {
+      tlv.classList.remove("open"); frame.innerHTML = ""; document.body.style.overflow = "";
+      if (tLast && tLast.focus) tLast.focus();
+    };
+    journey.addEventListener("click", function (e) {
+      var f = e.target.closest(".tl-photo");
+      if (f && !f.classList.contains("tl-emblem") && f.querySelector("img, video")) tOpen(f);
+    });
+    journey.addEventListener("keydown", function (e) {
+      var f = e.target.closest && e.target.closest(".tl-photo");
+      if (f && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); tOpen(f); }
+    });
+    /* make filled slots reachable by keyboard */
+    var markFocusable = function () {
+      slots().forEach(function (f) { if (!f.hasAttribute("tabindex")) { f.tabIndex = 0; f.setAttribute("role", "button"); f.setAttribute("aria-label", "Enlarge " + yearOf(f) + " photo"); } });
+    };
+    markFocusable(); setTimeout(markFocusable, 1500); window.addEventListener("load", markFocusable);
+    tlv.querySelector(".lb-close").addEventListener("click", tClose);
+    tlv.querySelector(".lb-prev").addEventListener("click", function () { tShow(tIdx - 1); });
+    tlv.querySelector(".lb-next").addEventListener("click", function () { tShow(tIdx + 1); });
+    tlv.addEventListener("click", function (e) { if (e.target === tlv || e.target === frame) tClose(); });
+    document.addEventListener("keydown", function (e) {
+      if (!tlv.classList.contains("open")) return;
+      if (e.key === "Escape") tClose();
+      if (e.key === "ArrowLeft") tShow(tIdx - 1);
+      if (e.key === "ArrowRight") tShow(tIdx + 1);
+    });
+  }
+
   /* Timeline video slots: play only while on screen, stay still for reduced-motion users */
   var tlVideos = document.querySelectorAll(".tl-video video");
   if (tlVideos.length) {
