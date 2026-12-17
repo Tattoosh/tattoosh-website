@@ -490,3 +490,8 @@ h3 { font-size: 1.3rem; font-weight: 700; }
 .tl-photos-3 { gap: .8rem; }
 .journey .tl-photos-3 .tl-photo { width: min(170px, 31%); }
 .journey .tl-photos-3 .tl-photo:nth-child(3) { transform: rotate(-2deg) translateY(4px); }
+/* keep the hover-grow on the third polaroid (its tilt rule above was overriding it) */
+@media (hover: hover) and (pointer: fine) {
+  .journey .tl-photos-3 .tl-photo:not(.tl-emblem):hover,
+  .journey .tl-photos-3 .tl-photo:not(.tl-emblem):focus-visible { transform: rotate(0) scale(1.6); z-index: 20; }
+}
