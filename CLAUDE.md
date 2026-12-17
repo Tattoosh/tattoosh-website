@@ -59,7 +59,7 @@ Plain static HTML/CSS/JS, no build step, no framework. Upload as-is.
 ## Done so far (highlights)
 - Full site built and live on tattoosh.com via Cloudflare; GitHub as master copy.
 - Home "Pick your poison" photos: angel-wings back tattoo composited onto a lightly blurred festival-field background (`angel-wings-back.jpg`), face-paint-with-sunglasses, straightened DIY-corner stall photo.
-- Gallery: 63 customer/stall photos + 28 crew photos (15 Dec: added the older 2008–2012 camera shots and new crew photos from Dropbox; skipped near-duplicates: IMG_2470 (= three-friends-face-paint), taoo3 (= sun-shoulder-tattoo), two supermen (used in timeline 2007)).
+- Gallery: 64 customer/stall photos + 28 crew photos (15 Dec: added the older 2008–2012 camera shots and new crew photos from Dropbox; skipped near-duplicates: IMG_2470 (= three-friends-face-paint), taoo3 (= sun-shoulder-tattoo), two supermen (used in timeline 2007)).
 - Our Story (live 15 Dec): new text and photo timeline; all years filled (2005–2023), with video clips in 2015 and 2023 (the 2008 "FileJuicer" watermark was cropped out).
 - DNS issue on 11 Dec: www.tattoosh.com showed NXDOMAIN only on Rami's ISP (Bezeq, 194.90.0.1) because of a cached "doesn't exist" answer. Cloudflare's records were correct, and it cleared on its own.
 

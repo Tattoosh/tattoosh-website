@@ -19,6 +19,7 @@
    ========================================================================== */
 
 window.TATTOOSH_GALLERY = [
+  { src: "images/gallery/black-hat-eye-face-paint.jpg", alt: "Grinning under a black hat with a bold black face paint design over one eye", tags: ["faces", "stall"] },
   { src: "images/gallery/tattoosh-stall-banner-field.jpg", alt: "The Tattoosh stall with its big red banner in a festival field", tags: ["stall"] },
   { src: "images/gallery/three-friends-night-face-paint.jpg", alt: "Three friends with leopard print and glitter face paint at night", tags: ["faces",  "festival"] },
   { src: "images/gallery/cobra-back-tattoo.jpg", alt: "Airbrushed cobra tattoo across a festival-goer's back", tags: ["tattoos"] },
