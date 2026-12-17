@@ -486,3 +486,7 @@ h3 { font-size: 1.3rem; font-weight: 700; }
   .tl-viewer .lb-prev { left: calc(50% - 64px); }
   .tl-viewer .lb-next { right: calc(50% - 64px); }
 }
+/* A year with three polaroids (2023) */
+.tl-photos-3 { gap: .8rem; }
+.journey .tl-photos-3 .tl-photo { width: min(170px, 31%); }
+.journey .tl-photos-3 .tl-photo:nth-child(3) { transform: rotate(-2deg) translateY(4px); }
