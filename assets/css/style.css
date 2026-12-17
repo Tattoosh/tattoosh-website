@@ -495,3 +495,5 @@ h3 { font-size: 1.3rem; font-weight: 700; }
   .journey .tl-photos-3 .tl-photo:not(.tl-emblem):hover,
   .journey .tl-photos-3 .tl-photo:not(.tl-emblem):focus-visible { transform: rotate(0) scale(1.6); z-index: 20; }
 }
+/* the third polaroid grows towards the left so it never runs off the right edge */
+.journey .tl-photos-3 .tl-photo:nth-child(3) { transform-origin: right center; }
